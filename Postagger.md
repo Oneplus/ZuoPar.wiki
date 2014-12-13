@@ -7,7 +7,7 @@
 | HasNumeric |
 | HasUppercase |
 | HasHyphen |
-| T0, T-1T0 |
+| T-1, T-2T-1 |
 
 ### Settings
 PennTreebank III (ldc1999t42) WSJ/TAGGED
