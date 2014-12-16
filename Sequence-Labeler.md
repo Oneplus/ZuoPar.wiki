@@ -1,10 +1,11 @@
 It takes the same input with CRFSuite and perform 1-order sequence labeling.
 
-# Chunking
-## Experimental Settings
+## Chunking Experiment
+### Settings
+CoNLL2000 Chunking shared-task data is used as training and testing data. Since development set was not provided in this shared-task, 5 is manually set as the iteration time.
 
 ### Features
-The feature templates in CRFSuite is adopted and CoNLL2000 Chunking shared-task data is used as training and testing data. Since development set was not provided in this shared-task, 5 is manually set as the iteration time.
+The feature templates in CRFSuite is adopted.
 
 ### Results
 ```
