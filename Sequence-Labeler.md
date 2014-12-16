@@ -1,4 +1,3 @@
-# Sequence Labeler
 It takes the same input with CRFSuite and perform 1-order sequence labeling.
 
 # Chunking
