@@ -5,4 +5,4 @@
  * arceager Dependency Parser
 * Semantic
  * Sementic Role Labeler
-
+* Sequence Labeler
