@@ -1,4 +1,3 @@
-## arceager
 ### Feature Templates
 The same with Zhang and Nirve (2011).
 
