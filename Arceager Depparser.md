@@ -15,5 +15,5 @@ Use Penn2Malt to convert the Phrase Structure Tree to Dependency Tree.
 ### Performance
 |   | Devel | Test  |
 |---|-------|-------|
-|UAS| 92.92 | 92.57 |
-|LAS| 92.06 | 91.73 |
+|UAS| 0.9289 | 0.9265 |
+|LAS| 0.9179 | 0.9160 |
