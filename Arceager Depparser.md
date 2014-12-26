@@ -7,9 +7,9 @@ The same with Zhang and Nirve (2011).
 
 #### Dependency
 PennTreebank III (ldc1999t42) WSJ/MRG
-- Train: section 00-18 (51712 sent)
-- Devel: section 19-22 (9054 sent)
-- Test: section 23-24 (7866 sent)
+- Train: section 2-21 (39832 sent)
+- Devel: section 22 (1700 sent)
+- Test: section 23 (2416 sent)
 Use Penn2Malt to convert the Phrase Structure Tree to Dependency Tree.
 
 ### Performance
@@ -17,3 +17,4 @@ Use Penn2Malt to convert the Phrase Structure Tree to Dependency Tree.
 |---|-------|-------|
 |UAS| 0.9289 | 0.9265 |
 |LAS| 0.9179 | 0.9160 |
+|SPD| 9.71 sent/s| 10.06 sent/s |
