@@ -13,3 +13,10 @@ PennTreebank III (ldc1999t42) WSJ/MRG
 * Test: section 23 (7866 sent)
 
 Use Penn2Malt to convert the Phrase Structure Tree to Dependency Tree.
+
+### Performance
+| | Devel | Test |
+|---|---|---|
+| UAS | 0.9260 | 0.9203 |
+| LAS | 0.9148 | 0.9091 |
+| SPD | 6.5637 sent/s | 6.4946 sent/s |
