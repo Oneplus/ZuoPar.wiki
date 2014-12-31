@@ -14,6 +14,7 @@ Use Penn2Malt to convert the Phrase Structure Tree to Dependency Tree.
 
 ### Performance
 without-minibatch
+
 |   | Devel | Test  |
 |---|-------|-------|
 |UAS| 0.9289 | 0.9265 |
@@ -21,6 +22,7 @@ without-minibatch
 |SPD| 9.71 sent/s| 10.06 sent/s |
 
 with-minibatch
+
 |   | Devel | Test  |
 |---|-------|-------|
 |UAS| 0.9312 | 0.9250 |
