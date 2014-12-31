@@ -13,8 +13,15 @@ PennTreebank III (ldc1999t42) WSJ/MRG
 Use Penn2Malt to convert the Phrase Structure Tree to Dependency Tree.
 
 ### Performance
+without-minibatch
 |   | Devel | Test  |
 |---|-------|-------|
 |UAS| 0.9289 | 0.9265 |
 |LAS| 0.9179 | 0.9160 |
 |SPD| 9.71 sent/s| 10.06 sent/s |
+
+with-minibatch
+|   | Devel | Test  |
+|---|-------|-------|
+|UAS| 0.9312 | 0.9250 |
+|LAS| 0.9200 | 0.9143 |
