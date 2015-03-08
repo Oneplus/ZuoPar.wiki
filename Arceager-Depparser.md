@@ -18,8 +18,8 @@ I perform several experiments by varying the *learning algorithm*, *update strat
 |Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter|Dev.UAS|Test.UAS|Test.LAS|Speed|
 |------|-------------------|---------------|--------------|----|-------|--------|--------|-----|
 |ZPar  |Averaged Perceptron| early update  |False         |    | 93.14 | 92.9   | 91.8   |     |
-|ZuoPar|Averaged Perceptron| early update  |False         | 21 | 93.02 | 92.82  | 91.72  |     |
-|ZuoPar|Passive Aggressive | early update  |False         | 30 | 92.93 | 92.93  | 91.91  |     |
+|ZuoPar|Averaged Perceptron| early update  |False         |    |       |        |        |     |
+|ZuoPar|Passive Aggressive | early update  |False         |    |       |        |        |     |
 |ZuoPar|Averaged Perceptron| max-violation |False         |    |       |        |        |     |
 |ZuoPar|Passive Aggressive | max-violation |False         |    |       |        |        |     |
 |ZuoPar|Averaged Perceptron| early update  |16/batch      |    |       |        |        |     |
