@@ -22,7 +22,7 @@ I perform several experiments by varying the *learning algorithm*, *update strat
 |ZuoPar|Passive Aggressive | early update  |False         |    |       |        |        |     |
 |ZuoPar|Averaged Perceptron| max-violation |False         |    |       |        |        |     |
 |ZuoPar|Passive Aggressive | max-violation |False         |    |       |        |        |     |
-|ZuoPar|Averaged Perceptron| early update  |16/batch      |    |       |        |        |     |
+|ZuoPar|Averaged Perceptron| early update  |16/batch      |    | 93.00 | 92.67  | 91.58  |     |
 |ZuoPar|Passive Aggressive | early update  |16/batch      |    |       |        |        |     |
 |ZuoPar|Averaged Perceptron| max-violation |16/batch      |    |       |        |        |     |
 |ZuoPar|Passive Aggressive | max-violation |16/batch      |    |       |        |        |     |
