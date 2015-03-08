@@ -19,7 +19,7 @@ I perform several experiments by varying the *learning algorithm*, *update strat
 |------|-------------------|---------------|--------------|----|-------|--------|--------|-----|
 |ZPar  |Averaged Perceptron| early update  |False         |    | 93.14 | 92.9   | 91.8   |     |
 |ZuoPar|Averaged Perceptron| early update  |False         | 21 | 93.02 | 92.82  | 91.72  |     |
-|ZuoPar|Passive Aggressive | early update  |False         | 30 | 92.94 | 92.96  | 91.93  |     |
+|ZuoPar|Passive Aggressive | early update  |False         | 30 | 92.93 | 92.93  | 91.91  |     |
 |ZuoPar|Averaged Perceptron| max-violation |False         |    |       |        |        |     |
 |ZuoPar|Passive Aggressive | max-violation |False         |    |       |        |        |     |
 |ZuoPar|Averaged Perceptron| early update  |16/batch      |    |       |        |        |     |
@@ -28,8 +28,8 @@ I perform several experiments by varying the *learning algorithm*, *update strat
 |ZuoPar|Passive Aggressive | max-violation |16/batch      |    |       |        |        |     |
 
 ## Reference
-**[Zhang and Nivre, 2011]**
+**[Zhang and Nivre, 2011]** Zhang, Yue, and Joakim Nivre. 2011, Transition-based Dependency Parsing with Rich Non-local Features, In _Proc. of ACL2011_.
 
-**[Huang et al., 2012]**
+**[Huang et al., 2012]** Huang, Liang, Suphan Fayong, and Yang Guo. 2012, Structured perceptron with inexact search, In _Proc. of NAACL2012_.
 
-**[Zhao et al., 2013]**
+**[Zhao et al., 2013]** Zhao, Kai and Huang, Liang, 2013, Minibatch and Parallelization for Online Large Margin Structured Learning, In _Proc. of NAACL2013_.
