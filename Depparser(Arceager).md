@@ -15,17 +15,17 @@ Use Penn2Malt to convert the Phrase Structure Tree to Dependency Tree.
 ### Result
 I perform several experiments by varying the *learning algorithm*, *update strategy*, *multi-threaded* settings. This experimental result can be seen as a reflection on the performance.
 
-|Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter|Dev.UAS|Test.UAS|Test.LAS|Speed|
-|------|-------------------|---------------|--------------|----|-------|--------|--------|-----|
-|ZPar  |Averaged Perceptron| early update  |False         |    | 93.14 | 92.9   | 91.8   |     |
-|ZuoPar|Averaged Perceptron| early update  |False         |    |       |        |        |     |
-|ZuoPar|Passive Aggressive | early update  |False         |    |       |        |        |     |
-|ZuoPar|Averaged Perceptron| max-violation |False         |    |       |        |        |     |
-|ZuoPar|Passive Aggressive | max-violation |False         |    |       |        |        |     |
-|ZuoPar|Averaged Perceptron| early update  |16/batch      | 21 | 93.00 | 92.67  | 91.58  |     |
-|ZuoPar|Passive Aggressive | early update  |16/batch      |    |       |        |        |     |
-|ZuoPar|Averaged Perceptron| max-violation |16/batch      |    |       |        |        |     |
-|ZuoPar|Passive Aggressive | max-violation |16/batch      |    |       |        |        |     |
+|Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter   |Dev.UAS|Test.UAS|Test.LAS|Speed|
+|------|-------------------|---------------|--------------|-------|-------|--------|--------|-----|
+|ZPar  |Averaged Perceptron| early update  |False         |       | 93.14 | 92.9   | 91.8   |     |
+|ZuoPar|Averaged Perceptron| early update  |False         | 21/30 | 93.01 | 92.84  | 91.75  |     |
+|ZuoPar|Passive Aggressive | early update  |False         |       |       |        |        |     |
+|ZuoPar|Averaged Perceptron| max-violation |False         |       |       |        |        |     |
+|ZuoPar|Passive Aggressive | max-violation |False         |       |       |        |        |     |
+|ZuoPar|Averaged Perceptron| early update  |16/batch      | 21/30 | 93.00 | 92.67  | 91.58  |     |
+|ZuoPar|Passive Aggressive | early update  |16/batch      |       |       |        |        |     |
+|ZuoPar|Averaged Perceptron| max-violation |16/batch      |       |       |        |        |     |
+|ZuoPar|Passive Aggressive | max-violation |16/batch      |       |       |        |        |     |
 
 ## Reference
 **[Zhang and Nivre, 2011]** Zhang, Yue, and Joakim Nivre. 2011, Transition-based Dependency Parsing with Rich Non-local Features, In _Proc. of ACL2011_.
