@@ -19,7 +19,7 @@ I perform several experiments by varying the *learning algorithm*, *update strat
 |------|-------------------|---------------|--------------|-------|-------|--------|--------|-----|
 |ZPar  |Averaged Perceptron| early update  |False         |       | 93.14 | 92.9   | 91.8   |     |
 |ZuoPar|Averaged Perceptron| early update  |False         | 21/30 | 93.01 | 92.84  | 91.75  |     |
-|ZuoPar|Passive Aggressive | early update  |False         |       |       |        |        |     |
+|ZuoPar|Passive Aggressive | early update  |False         | 19/30 | 92.90 | 92.74  | 91.66  |     |
 |ZuoPar|Averaged Perceptron| max-violation |False         |       |       |        |        |     |
 |ZuoPar|Passive Aggressive | max-violation |False         |       |       |        |        |     |
 |ZuoPar|Averaged Perceptron| early update  |16/batch      | 21/30 | 93.00 | 92.67  | 91.58  |     |
