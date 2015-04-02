@@ -1,14 +1,25 @@
 ## Feature Template
 
-I use the templates in Choi and McCallum (2013), which is rich in context features and morphological features.
+The I used templates is the same with that in Choi and McCallum (2013), which is rich in context features and morphological features.
 
 ## Experiments
 
-I perform an extensive set of experiments on the CoNLL2006 and CoNLL2009 data set.
-Since the CoNLL2006 data is lack of development set, I set 25 as the number of iteration.
-The learning algorithm I use is averaged perceptron.
+An comprehensive experiments on the PTB, CoNLL2006 and CoNLL2009 data set is conduct to evaluate the parser's performance. 
+The learning algorithm and update strategy for all the following experiments is _averaged perceptron_ and _early update_. No multi-threaded training is configured.
 
-CoNLL2006 experiment result:
+### PTB
+The detailed description can be founded in [the arceager page](/Oneplus/ZuoPar/wiki/Depparser(Arceager)).
+
+#### Results
+|Parser          |Iter   |Dev.UAS|Test.UAS|Test.LAS|
+|----------------|-------|-------|--------|--------|
+|ZuoPar(Arceager)| 21/30 | 93.01 | 92.84  | 91.75  |
+|ZuoPar(Choi2013)| 18/30 | 93.48 | 93.20  | 92.15  |
+
+### CoNLL2006
+Since the CoNLL2006 data is lack of development set, 25 is set as the number of iteration.
+
+#### Results
 
 |Language  |Test.UAS|Test.LAS|
 |----------|--------|--------|
@@ -27,3 +38,11 @@ CoNLL2006 experiment result:
 |Average   |        |        |
 
 **NOTE**: [1] Form in the Dutch data set includes multiple words. The multiple words form is tagged as UMW.
+
+### CoNLL2009
+As Bohnet note, the automatically predicted POS tag and morphological feature in the CoNLL 2009 data set is used.
+
+|Language | Iter  |Dev.UAS|Test.UAS|Test.LAS|
+|---------|-------|-------|--------|--------|
+|German   | 24/25 | 90.70 | 90.84  | 88.44  |
+|Czech    | 20/25 | 88.45 | 88.32  | 82.47  |
