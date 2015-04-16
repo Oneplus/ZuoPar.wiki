@@ -12,6 +12,9 @@ PennTreebank III (ldc1999t42) WSJ/MRG
 - Test: section 23 (2416 sent)
 Use Penn2Malt to convert the Phrase Structure Tree to Dependency Tree.
 
+### Loss Function
+For the passive aggressive algorithm, I use the number of wrongly predicted (partial-) structure as loss function. A wrong head count for one and a wrong relation count for one more.
+
 ### Result
 I perform several experiments by varying the *learning algorithm*, *update strategy*, *multi-threaded* settings. This experimental result can be seen as a reflection on the performance.
 
@@ -19,7 +22,7 @@ I perform several experiments by varying the *learning algorithm*, *update strat
 |------|-------------------|---------------|--------------|-------|-------|--------|--------|-----|
 |ZPar  |Averaged Perceptron| early update  |False         |       | 93.14 | 92.9   | 91.8   |     |
 |ZuoPar|Averaged Perceptron| early update  |False         | 21/30 | 93.01 | 92.84  | 91.75  |     |
-|ZuoPar|Passive Aggressive | early update  |False         | 19/30 | 92.90 | 92.74  | 91.66  |     |
+|ZuoPar|Passive Aggressive | early update  |False         | 27/30 | 93.11 | 92.96  | 91.91  |     |
 |ZuoPar|Averaged Perceptron| max-violation |False         |       |       |        |        |     |
 |ZuoPar|Passive Aggressive | max-violation |False         |       |       |        |        |     |
 |ZuoPar|Averaged Perceptron| early update  |16/batch      | 21/30 | 93.00 | 92.67  | 91.58  |     |
