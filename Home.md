@@ -1,6 +1,6 @@
 ## Introduction
 
-*ZuoPar* is an unofficial restruction of the [*ZPar*](http://sourceforge.net/projects/zpar/). Like the original ZPar project, ZuoPar presents a general framework for transition-based method. In additional to providing the basic components in ZPar, ZuoPar also tries to provides a more flexible way of implementing a brand-new transition-based method. Features for ZuoPar includes:
+*ZuoPar* is an unofficial restruction of the [*ZPar*](http://sourceforge.net/projects/zpar/). Like the original ZPar project, ZuoPar presents a general framework for transition-based method. In addition to the basic components in ZPar, ZuoPar also tries to provides a more flexible way of implementing a brand-new transition-based method. Features for ZuoPar includes:
 - Structured online learning algorithm: *averaged perceptron*, *passive aggressive*.
 - A branch ways of extracting features from a instance, structure.
 - Implemented in Boost and C++0x
