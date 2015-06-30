@@ -11,10 +11,10 @@
  * [Chinese Word Segmentor]()
  * [Part-of-Speech Tagger (M.Collins, 2002, EMNLP)]()
 * Dependency Parser
- * [arcstandard]()
- * [arceager (Zhang and Nivre, 2011, ACL)](Arceager-Dependency-Parser)
- * [choi2013 (Choi and McCallumn, 2013, ACL)]()
- * [swap (Bohnet and Nivre, 2012, EMNLP)]()
+ * [arcstandard](Depparser(Arcstandard))
+ * [arceager (Zhang and Nivre, 2011, ACL)](Depparser(Arceager))
+ * [choi2013 (Choi and McCallumn, 2013, ACL)](Depparser(Choi2013))
+ * [swap (Bohnet and Nivre, 2012, EMNLP)](Depparser(Swap))
  * [Neural Network greedy parser (Chen and Manning, 2014, EMNLP)]()
 * Constituent Parser
  * TODO
