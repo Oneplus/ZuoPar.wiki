@@ -15,7 +15,8 @@
  * [arceager (Zhang and Nivre, 2011, ACL)](Depparser(Arceager))
  * [choi2013 (Choi and McCallumn, 2013, ACL)](Depparser(Choi2013))
  * [swap (Bohnet and Nivre, 2012, EMNLP)](Depparser(Swap))
- * [Neural Network greedy parser (Chen and Manning, 2014, EMNLP)]()
+ * [neural network greedy parser (Chen and Manning, 2014, EMNLP)](NNDepparser(Chen14))
+ * [neural network structured parser (Weiss et. al, 2015, ACL)](NNDepparser(Weiss15))
 * Constituent Parser
  * TODO
 * CCG Parser (syntactic part)
