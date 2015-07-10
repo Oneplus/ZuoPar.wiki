@@ -15,6 +15,9 @@ Use Penn2Malt to convert the Phrase Structure Tree to Dependency Tree.
 ### Loss Function
 For the passive aggressive algorithm, I use the number of wrongly predicted (partial-) structure as loss function. A wrong head count for one and a wrong relation count for one more.
 
+### Evaluation
+Parsing performance is evaluated with `scripts/dependency/evaluate.py` with `language=chen2014en` and it exclude the <code>'' `` , . :</code> in gold treebank.
+
 ### b/64 Result
 Fixing beam size to 64, I perform several experiments by varying the *learning algorithm*, *update strategy*, *multi-threaded* settings. This experimental result can be seen as a reflection on the performance.
 
