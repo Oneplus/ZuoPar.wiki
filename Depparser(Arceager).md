@@ -15,7 +15,7 @@ Use Penn2Malt to convert the Phrase Structure Tree to Dependency Tree.
 ### Loss Function
 For the passive aggressive algorithm, I use the number of wrongly predicted (partial-) structure as loss function. A wrong head count for one and a wrong relation count for one more.
 
-### Beam 64 Result
+### b/64 Result
 Fixing beam size to 64, I perform several experiments by varying the *learning algorithm*, *update strategy*, *multi-threaded* settings. This experimental result can be seen as a reflection on the performance.
 
 |Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter   |Dev.UAS|Test.UAS|Test.LAS|
@@ -30,7 +30,7 @@ Fixing beam size to 64, I perform several experiments by varying the *learning a
 |ZuoPar|Averaged Perceptron| max-violation |16/batch      |       |       |        |        |
 |ZuoPar|Passive Aggressive | max-violation |16/batch      |       |       |        |        |
 
-### Beam 1 Result
+### b/1 Result
 
 Also, I tried to preform parsing experiment by setting beam size to 1.
 
@@ -40,6 +40,7 @@ Also, I tried to preform parsing experiment by setting beam size to 1.
 |ZuoPar|Passive Aggressive | early update  |False         | 22/50 | 88.92 | 88.62  | 87.27  |
 
 **NOTE**, setting beam size to 1 can barely considered as an approximation to the greedy search parser.
+Because the greedy parser and beam/1 parser are not learnt in the same way.
 
 ## Reference
 **[Zhang and Nivre, 2011]** Zhang, Yue, and Joakim Nivre. 2011, Transition-based Dependency Parsing with Rich Non-local Features, In _Proc. of ACL2011_.
