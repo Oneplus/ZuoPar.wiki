@@ -18,26 +18,26 @@ For the passive aggressive algorithm, I use the number of wrongly predicted (par
 ### Beam 64 Result
 Fixing beam size to 64, I perform several experiments by varying the *learning algorithm*, *update strategy*, *multi-threaded* settings. This experimental result can be seen as a reflection on the performance.
 
-|Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter   |Dev.UAS|Test.UAS|Test.LAS|Speed|
-|------|-------------------|---------------|--------------|-------|-------|--------|--------|-----|
-|ZPar  |Averaged Perceptron| early update  |False         |       | 93.14 | 92.9   | 91.8   |     |
-|ZuoPar|Averaged Perceptron| early update  |False         | 21/30 | 93.01 | 92.84  | 91.75  |     |
-|ZuoPar|Passive Aggressive | early update  |False         | 27/30 | 93.11 | 92.97  | 91.91  |     |
-|ZuoPar|Averaged Perceptron| max-violation |False         | 15/30 | 93.01 | 92.67  | 91.60  |     |
-|ZuoPar|Passive Aggressive | max-violation |False         | 14/30 | 93.06 | 92.77  | 91.71  |     |
-|ZuoPar|Averaged Perceptron| early update  |16/batch      | 21/30 | 93.00 | 92.67  | 91.58  |     |
-|ZuoPar|Passive Aggressive | early update  |16/batch      |       |       |        |        |     |
-|ZuoPar|Averaged Perceptron| max-violation |16/batch      |       |       |        |        |     |
-|ZuoPar|Passive Aggressive | max-violation |16/batch      |       |       |        |        |     |
+|Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter   |Dev.UAS|Test.UAS|Test.LAS|
+|------|-------------------|---------------|--------------|-------|-------|--------|--------|
+|ZPar  |Averaged Perceptron| early update  |False         |       | 93.14 | 92.9   | 91.8   |
+|ZuoPar|Averaged Perceptron| early update  |False         | 21/30 | 93.01 | 92.84  | 91.75  |
+|ZuoPar|Passive Aggressive | early update  |False         | 27/30 | 93.11 | 92.97  | 91.91  |
+|ZuoPar|Averaged Perceptron| max-violation |False         | 15/30 | 93.01 | 92.67  | 91.60  |
+|ZuoPar|Passive Aggressive | max-violation |False         | 14/30 | 93.06 | 92.77  | 91.71  |
+|ZuoPar|Averaged Perceptron| early update  |16/batch      | 21/30 | 93.00 | 92.67  | 91.58  |
+|ZuoPar|Passive Aggressive | early update  |16/batch      |       |       |        |        |
+|ZuoPar|Averaged Perceptron| max-violation |16/batch      |       |       |        |        |
+|ZuoPar|Passive Aggressive | max-violation |16/batch      |       |       |        |        |
 
 ### Beam 1 Result
 
 Also, I tried to preform parsing experiment by setting beam size to 1.
 
-|Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter   |Dev.UAS|Test.UAS|Test.LAS|Speed|
-|------|-------------------|---------------|--------------|-------|-------|--------|--------|-----|
-|ZuoPar|Averaged Perceptron| early update  |False         | 22/50 | 89.26 | 88.84  | 87.49  |     |
-|ZuoPar|Passive Aggressive | early update  |False         | 22/50 | 88.92 | 88.62  | 87.27  |     |
+|Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter   |Dev.UAS|Test.UAS|Test.LAS|
+|------|-------------------|---------------|--------------|-------|-------|--------|--------|
+|ZuoPar|Averaged Perceptron| early update  |False         | 22/50 | 89.26 | 88.84  | 87.49  |
+|ZuoPar|Passive Aggressive | early update  |False         | 22/50 | 88.92 | 88.62  | 87.27  |
 
 **NOTE**, setting beam size to 1 can barely considered as an approximation to the greedy search parser.
 
