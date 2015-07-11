@@ -24,11 +24,11 @@ Fixing beam size to 64, I perform several experiments by varying the *learning a
 |Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter   |Dev.UAS|Test.UAS|Test.LAS|
 |------|-------------------|---------------|--------------|-------|-------|--------|--------|
 |ZPar  |Averaged Perceptron| early update  |False         |       | 93.14 | 92.9   | 91.8   |
-|ZuoPar|Averaged Perceptron| early update  |False         | 21/30 | 93.01 | 92.84  | 91.75  |
-|ZuoPar|Passive Aggressive | early update  |False         | 27/30 | 93.11 | 92.97  | 91.91  |
-|ZuoPar|Averaged Perceptron| max-violation |False         | 15/30 | 93.01 | 92.67  | 91.60  |
-|ZuoPar|Passive Aggressive | max-violation |False         | 14/30 | 93.06 | 92.77  | 91.71  |
-|ZuoPar|Averaged Perceptron| early update  |16/batch      | 21/30 | 93.00 | 92.67  | 91.58  |
+|ZuoPar|Averaged Perceptron| early update  |False         | 23/30 | 93.05 | 92.69  | 91.66  |
+|ZuoPar|Passive Aggressive | early update  |False         | 21/30 | 93.11 | 92.71  | 91.66  |
+|ZuoPar|Averaged Perceptron| max-violation |False         |  |  |   |   |
+|ZuoPar|Passive Aggressive | max-violation |False         |  |  |   |   |
+|ZuoPar|Averaged Perceptron| early update  |16/batch      |  |  |   |   |
 |ZuoPar|Passive Aggressive | early update  |16/batch      |       |       |        |        |
 |ZuoPar|Averaged Perceptron| max-violation |16/batch      |       |       |        |        |
 |ZuoPar|Passive Aggressive | max-violation |16/batch      |       |       |        |        |
