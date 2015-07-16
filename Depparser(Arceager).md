@@ -1,3 +1,8 @@
+## Facilities
+
+- `./bin/depparser_arceager`
+- `./bin/depparser_arceager_greedy`
+
 ## Feature Templates
 The same with Zhang and Nivre (2011).
 
@@ -10,6 +15,7 @@ PennTreebank III (ldc1999t42) WSJ/MRG
 - Train: section 2-21 (39832 sent)
 - Devel: section 22 (1700 sent)
 - Test: section 23 (2416 sent)
+
 Use Penn2Malt to convert the Phrase Structure Tree to Dependency Tree.
 
 ### Loss Function
@@ -24,8 +30,8 @@ Fixing beam size to 64, I perform several experiments by varying the *learning a
 |Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter   |Dev.UAS|Test.UAS|Test.LAS|
 |------|-------------------|---------------|--------------|-------|-------|--------|--------|
 |ZPar  |Averaged Perceptron| early update  |False         |       | 93.14 | 92.9   | 91.8   |
-|ZuoPar|Averaged Perceptron| early update  |False         | 23/30 | 93.05 | 92.69  | 91.66  |
-|ZuoPar|Passive Aggressive | early update  |False         | 21/30 | 93.11 | 92.71  | 91.66  |
+|ZuoPar|Averaged Perceptron| early update  |False         | /30 |  |   |   |
+|ZuoPar|Passive Aggressive | early update  |False         | /30 |  |   |   |
 |ZuoPar|Averaged Perceptron| max-violation |False         |  |  |   |   |
 |ZuoPar|Passive Aggressive | max-violation |False         |  |  |   |   |
 |ZuoPar|Averaged Perceptron| early update  |16/batch      |  |  |   |   |
@@ -39,11 +45,20 @@ Also, I tried to preform parsing experiment by setting beam size to 1.
 
 |Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter   |Dev.UAS|Test.UAS|Test.LAS|
 |------|-------------------|---------------|--------------|-------|-------|--------|--------|
-|ZuoPar|Averaged Perceptron| early update  |False         | 22/50 | 89.26 | 88.84  | 87.49  |
-|ZuoPar|Passive Aggressive | early update  |False         | 22/50 | 88.92 | 88.62  | 87.27  |
+|ZuoPar|Averaged Perceptron| early update  |False         | 25/50 | 88.81 | 88.60  | 87.40  |
+|ZuoPar|Passive Aggressive | early update  |False         |  |  |   |    |
 
 **NOTE**, setting beam size to 1 can barely considered as an approximation to the greedy search parser.
 Because the greedy parser and beam/1 parser are not learnt in the same way.
+
+### Greedy Result
+There are also a greedy parser, and the results are listed below.
+
+|Parser|Learning Algorithm |Iter   |Dev.UAS|Test.UAS|Test.LAS|
+|------|-------------------|-------|-------|--------|--------|
+|ZuoPar|Averaged Perceptron|  4/15 | 88.47 | 88.24  | 86.89  |
+
+According to Zhang and Nivre (2012), greedy parser with global features are less accurate.
 
 ## Reference
 **[Zhang and Nivre, 2011]** Zhang, Yue, and Joakim Nivre. 2011, Transition-based Dependency Parsing with Rich Non-local Features, In _Proc. of ACL2011_.
