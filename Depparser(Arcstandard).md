@@ -26,7 +26,7 @@ Please refer to the [Arceager dependency parser](Depparser(Arceager))
 
 |Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter   |Dev.UAS|Test.UAS|Test.LAS|
 |------|-------------------|---------------|--------------|-------|-------|--------|--------|
-|ZuoPar|Averaged Perceptron| early update  |False         | /50 |  |   |   |
+|ZuoPar|Averaged Perceptron| early update  |False         | 22/50 | 87.85 | 87.43  | 86.19  |
 |ZuoPar|Passive Aggressive | early update  |False         | 30/50 | 87.47 | 87.23  | 85.92  |
 
 ### Greedy Result
