@@ -1,3 +1,8 @@
+## Facilities
+
+- `./bin/depparser_arcstandard`
+- `./bin/depparser_arcstandard_greedy`
+
 ## Feature Template and Settings
 
 Please refer to the [Arceager dependency parser](Depparser(Arceager))
@@ -8,8 +13,8 @@ Please refer to the [Arceager dependency parser](Depparser(Arceager))
 
 |Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter   |Dev.UAS|Test.UAS|Test.LAS|
 |------|-------------------|---------------|--------------|-------|-------|--------|--------|
-|ZuoPar|Averaged Perceptron| early update  |False         | 30/30 | 92.67 | 92.15  | 91.03  |
-|ZuoPar|Passive Aggressive | early update  |False         | 21/30 | 92.51 | 92.17  | 91.06  |
+|ZuoPar|Averaged Perceptron| early update  |False         | /30 |  |   |   |
+|ZuoPar|Passive Aggressive | early update  |False         | /30 |  |   |   |
 |ZuoPar|Averaged Perceptron| max-violation |False         |  |  |   |   |
 |ZuoPar|Passive Aggressive | max-violation |False         |  |  |   |   |
 |ZuoPar|Averaged Perceptron| early update  |16/batch      |  |  |   |   |
@@ -21,5 +26,11 @@ Please refer to the [Arceager dependency parser](Depparser(Arceager))
 
 |Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter   |Dev.UAS|Test.UAS|Test.LAS|
 |------|-------------------|---------------|--------------|-------|-------|--------|--------|
-|ZuoPar|Averaged Perceptron| early update  |False         | 34/50 | 87.39 | 86.82  | 85.45  |
-|ZuoPar|Passive Aggressive | early update  |False         | 23/50 | 87.28 | 86.59  | 85.21  |
+|ZuoPar|Averaged Perceptron| early update  |False         | /50 |  |   |   |
+|ZuoPar|Passive Aggressive | early update  |False         | 30/50 | 87.47 | 87.23  | 85.92  |
+
+### Greedy Result
+
+|Parser|Learning Algorithm |Iter   |Dev.UAS|Test.UAS|Test.LAS|
+|------|-------------------|-------|-------|--------|--------|
+|ZuoPar|Averaged Perceptron|  3/15 | 87.76 |  87.34 |  86.13 |
