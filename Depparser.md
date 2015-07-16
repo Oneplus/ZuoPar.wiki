@@ -4,16 +4,16 @@
 - supporting minibatch multi-threaded training
 - supporting max-violation and early update
 
-## Benchmark
+## Tricky staffs
 
-Along with the state-of-the-art parser.
+### Root position
 
-### Tricky staff
+According to Miguel and Joakim (2013), different positions of the `dummy root` in dependency tree influence the parsing accuracy. However, in ZuoPar, all input dependency tree are considered as left root CoNLLx format.
 
-#### Trick 1
+### Treebank conversion strategy
 Generally speaking, currently trends on PTB evaluation falls into two genres, the _Penn2malt Dependency_ and _Stanford Dependency_, based on the constituent to dependency tools used. Utilizing different treebank conversion tools may result in different parsing accuracies.
 
-#### Trick 2
+### Evaluation method
 Parsing evaluation can also be a problem. The most problematic part is the definition of punctuation when evaluated without punctuation. `eval.pl` has been applied to CoNLLx for years but not directly applied to PTB evaluation. To my knowledge, there has been three evaluation methods.
 - `eval.py` in `Zpar` project: Some handcraft punctuation on form
 - `eval.pl` for CoNLLx: unicode punctuation on form
@@ -21,6 +21,10 @@ Parsing evaluation can also be a problem. The most problematic part is the defin
 - chen2014: Excluding <code>'' `` , . :</code>
 
 Unfortunately, different evaluation scripts result in different evaluation results. Some even different by over 0.2 UAS.
+## Benchmark
+
+Along with the state-of-the-art parser.
+
 
 ### PTB
 
@@ -29,6 +33,8 @@ Unfortunately, different evaluation scripts result in different evaluation resul
 ### CoNLL 2009
 
 ## Reference
+
+**[Miguel and Joakim]** Ballesteros, Miguel and Nivre, Joakim. 2013, Going to the roots of dependency parsing, In _Computational Linguistics 2013_.
 
 **[Huang et al., 2012]** Huang, Liang, Suphan Fayong, and Yang Guo. 2012, Structured perceptron with inexact search, In _Proc. of NAACL2012_.
 
