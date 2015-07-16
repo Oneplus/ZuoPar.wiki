@@ -8,7 +8,7 @@ The same with Zhang and Nivre (2011).
 
 ## Experiments
 ### Postag
-Part-of-Speech tagging is obtained from Yue Zhangg by performing 10-fold jackknifing on Penn Treebank. The postagging accuracy is 97.3 on PTB.
+Part-of-Speech tagging is obtained from Yue Zhangg by performing 10-fold jackknifing on Penn Treebank. The postagging accuracy is **97.3** on PTB.
 
 ### Dependency
 PennTreebank III (ldc1999t42) WSJ/MRG
@@ -56,12 +56,14 @@ There are also a greedy parser, and the results are listed below.
 
 |Parser|Learning Algorithm |Iter   |Dev.UAS|Test.UAS|Test.LAS|
 |------|-------------------|-------|-------|--------|--------|
-|ZuoPar|Averaged Perceptron|  4/15 | 88.47 | 88.24  | 86.89  |
+|ZuoPar|Averaged Perceptron|  4/15 | 88.88 | 88.75  | 87.56  |
 
 According to Zhang and Nivre (2012), greedy parser with global features are less accurate.
 
 ## Reference
 **[Zhang and Nivre, 2011]** Zhang, Yue, and Joakim Nivre. 2011, Transition-based Dependency Parsing with Rich Non-local Features, In _Proc. of ACL2011_.
+
+**[Zhang and Nivre, 2012]** Zhang, Yue, and Joakim Nivre. 2012, Analyzing the Effect of Global Learning and Beam-Search on Transition-Based Dependency Parsing, In _Proc. of COLING2012_.
 
 **[Huang et al., 2012]** Huang, Liang, Suphan Fayong, and Yang Guo. 2012, Structured perceptron with inexact search, In _Proc. of NAACL2012_.
 
