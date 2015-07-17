@@ -56,7 +56,7 @@ There are also a greedy parser, and the results are listed below.
 
 |Parser|Learning Algorithm |Iter   |Dev.UAS|Test.UAS|Test.LAS|
 |------|-------------------|-------|-------|--------|--------|
-|ZuoPar|Averaged Perceptron|  4/15 | 88.88 | 88.75  | 87.56  |
+|ZuoPar|Averaged Perceptron|  4/15 | 88.88 | 88.94  | 87.74  |
 
 According to Zhang and Nivre (2012), greedy parser with global features are less accurate.
 
