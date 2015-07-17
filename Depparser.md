@@ -8,7 +8,9 @@
 
 ### Root position
 
-According to Miguel and Joakim (2013), different positions of the `dummy root` in dependency tree influence the parsing accuracy. However, in ZuoPar, all input dependency tree are considered as left root CoNLLx format.
+According to Miguel and Joakim (2013), different positions of the `dummy root` in dependency tree influence the parsing accuracy. However, in ZuoPar, all input dependency tree are considered as _left root_ CoNLLx format.
+
+Additionally, I found that using _left root_ perform better on `./bin/depparser_arceager` than _none root_. My result is inconsistent with Miguel and Joakim (2013). Maybe it's just something trivial.
 
 ### Treebank conversion strategy
 Generally speaking, currently trends on PTB evaluation falls into two genres, the _Penn2malt Dependency_ and _Stanford Dependency_, based on the constituent to dependency tools used. Utilizing different treebank conversion tools may result in different parsing accuracies.
@@ -34,7 +36,7 @@ Along with the state-of-the-art parser.
 
 ## Reference
 
-**[Miguel and Joakim]** Ballesteros, Miguel and Nivre, Joakim. 2013, Going to the roots of dependency parsing, In _Computational Linguistics 2013_.
+**[Miguel and Joakim, 2013]** Ballesteros, Miguel and Nivre, Joakim. 2013, Going to the roots of dependency parsing, In _Computational Linguistics 2013_.
 
 **[Huang et al., 2012]** Huang, Liang, Suphan Fayong, and Yang Guo. 2012, Structured perceptron with inexact search, In _Proc. of NAACL2012_.
 
