@@ -45,8 +45,8 @@ Also, I tried to preform parsing experiment by setting beam size to 1.
 
 |Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter   |Dev.UAS|Test.UAS|Test.LAS|
 |------|-------------------|---------------|--------------|-------|-------|--------|--------|
-|ZuoPar|Averaged Perceptron| early update  |False         | 33/50 | 88.70 | 88.47  | 87.27  |
-|ZuoPar|Passive Aggressive | early update  |False         | 30/50 | 88.53 | 88.37  | 87.17  |
+|ZuoPar|Averaged Perceptron| early update  |False         | 37/50 | 88.75 | 88.59  | 87.40  |
+|ZuoPar|Passive Aggressive | early update  |False         | 20/50 | 88.59 | 88.40  | 87.17  |
 
 **NOTE**, setting beam size to 1 can barely considered as an approximation to the greedy search parser.
 Because the greedy parser and beam/1 parser are not learnt in the same way.
