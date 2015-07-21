@@ -30,10 +30,10 @@ Fixing beam size to 64, I perform several experiments by varying the *learning a
 |Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter   |Dev.UAS|Test.UAS|Test.LAS|
 |------|-------------------|---------------|--------------|-------|-------|--------|--------|
 |ZPar  |Averaged Perceptron| early update  |False         |       | 93.14 | 92.9   | 91.8   |
-|ZuoPar|Averaged Perceptron| early update  |False         | /30 |  |   |   |
-|ZuoPar|Passive Aggressive | early update  |False         | /30 |  |   |   |
-|ZuoPar|Averaged Perceptron| max-violation |False         |  |  |   |   |
-|ZuoPar|Passive Aggressive | max-violation |False         |  |  |   |   |
+|ZuoPar|Averaged Perceptron| early update  |False         | 18/30 | 93.31 | 92.87 | 91.88  |
+|ZuoPar|Passive Aggressive | early update  |False         | 24/30 | 93.28 | 93.07  | 92.02  |
+|ZuoPar|Averaged Perceptron| max-violation |False         | 8/30 | 93.22 | 92.92  | 91.94  |
+|ZuoPar|Passive Aggressive | max-violation |False         | 8/30 | 93.24 | 92.85  | 91.89  |
 |ZuoPar|Averaged Perceptron| early update  |16/batch      |  |  |   |   |
 |ZuoPar|Passive Aggressive | early update  |16/batch      |       |       |        |        |
 |ZuoPar|Averaged Perceptron| max-violation |16/batch      |       |       |        |        |
