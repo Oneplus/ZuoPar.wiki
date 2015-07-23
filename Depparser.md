@@ -23,6 +23,12 @@ Parsing evaluation can also be a problem. The most problematic part is the defin
 - chen2014: Excluding <code>'' `` , . :</code>
 
 Unfortunately, different evaluation scripts result in different evaluation results. Some even different by over 0.2 UAS.
+
+### Is max-violation useful?
+
+Judging from our experiment, `max-violation` converge at earlier iteration, but the performance is generally lower than the standard `early-update`. I also found that, if we use the `NONE root` position settings, the _faster converge_ conclusion do not hold.
+Is max-violation useful? More experiments should be conduct to prove that.
+
 ## Benchmark
 
 Along with the state-of-the-art parser.
