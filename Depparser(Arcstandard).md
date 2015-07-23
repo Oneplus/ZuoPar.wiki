@@ -13,10 +13,10 @@ Please refer to the [Arceager dependency parser](Depparser(Arceager))
 
 |Parser|Learning Algorithm |Update strategy|Multi-threaded|Iter   |Dev.UAS|Test.UAS|Test.LAS|
 |------|-------------------|---------------|--------------|-------|-------|--------|--------|
-|ZuoPar|Averaged Perceptron| early update  |False         | /30 |  |   |   |
-|ZuoPar|Passive Aggressive | early update  |False         | /30 |  |   |   |
-|ZuoPar|Averaged Perceptron| max-violation |False         |  |  |   |   |
-|ZuoPar|Passive Aggressive | max-violation |False         |  |  |   |   |
+|ZuoPar|Averaged Perceptron| early update  |False         | 27/30 | 92.97 | 92.54  | 91.49 |
+|ZuoPar|Passive Aggressive | early update  |False         | 24/30 | 92.95 | 92.48  | 91.41 |
+|ZuoPar|Averaged Perceptron| max-violation |False         | 8/30 | 92.70 | 92.39 | 91.32 |
+|ZuoPar|Passive Aggressive | max-violation |False         | 8/30 | 92.65 | 92.38 | 91.28 |
 |ZuoPar|Averaged Perceptron| early update  |16/batch      |  |  |   |   |
 |ZuoPar|Passive Aggressive | early update  |16/batch      |       |       |        |        |
 |ZuoPar|Averaged Perceptron| max-violation |16/batch      |       |       |        |        |
