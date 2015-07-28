@@ -21,8 +21,8 @@ Since the CoNLL2006 data is lack of development set, 25 is set as the number of 
 
 #### Results
 
-|Language  |Test.UAS(BeamSearch)|Test.LAS(BeamSearch)|Test.UAS(GreedySearch)|Test.LAS(GreedySearch)|
-|----------|--------------------|--------------------|----------------------|--------------------|
+|Language  |Test.UAS(b=64)|Test.LAS(b=64)|Test.UAS(greedy)|Test.LAS(greedy)|
+|----------|--------------|--------------|----------------|----------------|
 |Arabic    |79.44   |68.78   |77.29  | 66.75  |
 |Bulgarian |        |        |80.07  | 69.88  |
 |Czech     |        |        |83.16  | 78.00  |
