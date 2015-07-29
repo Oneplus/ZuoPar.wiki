@@ -23,19 +23,19 @@ Since the CoNLL2006 data is lack of development set, 25 is set as the number of 
 
 |Language  |Test.UAS(b=64)|Test.LAS(b=64)|Test.UAS(greedy)|Test.LAS(greedy)|
 |----------|--------------|--------------|----------------|----------------|
-|Arabic    |79.44   |68.78   |77.29  | 66.75  |
-|Bulgarian |        |        |80.07  | 69.88  |
-|Czech     |        |        |83.16  | 78.00  |
-|Danish    |91.46   |87.03   |84.03  | 74.97  |
-|Dutch[1]  |84.35   |81.21   |69.73  | 61.06  |
-|German    |        |        |81.03  | 71.94  |
-|Japanese  |93.76   |92.14   |82.35  | 68.06  |
-|Portuguese|92.31   |88.70   |90.04  | 86.40  |
-|Slovene   |85.01   |76.72   |76.70  | 68.98  |
-|Spanish   |        |        |79.76  | 74.07  |
-|Swedish   |91.16   |85.70   |81.28  | 69.83  |
-|Turkish   |76.48   |66.20   |67.36  | 47.48  |
-|Average   |        |        |79.40  | 69.84  |
+|Arabic    |79.44   |68.78   |  |   |
+|Bulgarian |        |        |  |   |
+|Czech     |        |        |  |   |
+|Danish    |91.46   |87.03   |  |   |
+|Dutch[1]  |84.35   |81.21   |  |  |
+|German    |        |        |  |  |
+|Japanese  |93.76   |92.14   | |  |
+|Portuguese|92.31   |88.70   | |  |
+|Slovene   |85.01   |76.72   |  |   |
+|Spanish   |        |        |  |   |
+|Swedish   |91.16   |85.70   |  |   |
+|Turkish   |76.48   |66.20   | |   |
+|Average   |        |        | |  |
 
 **NOTE**: [1] Form in the Dutch data set includes multiple words. The multiple words form is tagged as UMW.
 
