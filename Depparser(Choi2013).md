@@ -35,7 +35,7 @@ Since the CoNLL2006 data is lack of development set, 25 is set as the number of 
 |Spanish   | 87.62   | 84.81   | 83.71 | 80.30 |
 |Swedish   | 91.58   | 86.02   | 89.17 | 83.91 |
 |Turkish   | 76.60   | 66.36   | 73.75 | 63.11 |
-|Average   |         |         | 84.02 | 78.74 |
+|Average   | 88.17   | 83.08   | 84.02 | 78.74 |
 
 **NOTE**: [1] Form in the Dutch data set includes multiple words. The multiple words form is tagged as UMW.
 
