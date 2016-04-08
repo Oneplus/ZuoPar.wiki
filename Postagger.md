@@ -29,4 +29,4 @@ Chinese Treebank 5 (CTB5)
 ### Performance
 | System | Devel | Test  |
 |--------|-------|-------|
-| ZuoPar | 95.74 | 95.05 |
+| ZuoPar | 95.87 | 95.08 |
