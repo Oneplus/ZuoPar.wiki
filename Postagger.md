@@ -18,7 +18,7 @@ PennTreebank III (ldc1999t42) WSJ/TAGGED
 ### Performance
 | System | Devel | Test  |
 |--------|-------|-------|
-| Zuopar | 97.06 | 97.16 |
+| Zuopar | 97.08 | 97.16 |
 
 ### Chinese Settings
 Chinese Treebank 5 (CTB5)
